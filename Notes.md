@@ -16,5 +16,5 @@ Same as 1, we have better implementations. But the improvement should mainly be 
 
 **5. Why is our Baseline in lane detection sometimes have insanely good performance?**
 
-Our lane detection baseline is no different from popular baseline in the literature, i.e. semantic segmentation + lane existence branch. However, as a neutral codebase, we have no bias toward baselines. Sometimes in the literature, best hyper-parameters are selected on the proposed method and used on baseline without further testing. For instance, message passing methods SCNN/RESA are very robust against learning rate and backbone change, while baseline models (albeit primitive and inferior) are very sensitive to those hyper-parameters.
+Our lane detection baseline is no different from popular baseline in the literature, i.e. semantic segmentation + lane existence branch. However, as a neutral codebase, we have no bias toward baselines. Sometimes in the literature, best hyper-parameters are selected on the proposed method and used on baseline without further testing. For instance, message passing methods SCNN/RESA are very robust against learning rate and backbone change, while baseline models (albeit primitive and inferior) are very sensitive to those hyper-parameters. So as we find good hyper-parameters via a grid search on validation set, baselines tend to have better performance.
 
