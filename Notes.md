@@ -1,4 +1,4 @@
-1. Why is our implementation always seem a bit better than other implementations?
+1. Why is our implementation always seem a bit better than other implementations in general?
 
 e.g. DeepLab on VOC, ERFNet on Cityscapes, CULane, etc. For all methods, due to saved memory from mixed precision training, we use relatively large batch size (at least 4 or 8), large learning rate and **do not** freeze BN parameters. Also checkpointing for the best model is applied for segmentation.
 
