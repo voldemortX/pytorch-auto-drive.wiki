@@ -14,3 +14,7 @@ If you look at the VGG16-SCNN results on CULane, our re-implementation is no-dou
 
 Same as 1, we have better implementations. But the improvement should mainly be attributed to us using the same advanced augmentation scheme and learning rate scheduler from ERFNet for ENet.
 
+**5. Why is our Baseline in lane detection sometimes have insanely good performance?**
+
+Our lane detection baseline is no different from popular baseline in the literature, i.e. semantic segmentation + lane existence branch. However, as a neutral codebase, we have no bias toward baselines. Sometimes in the literature, best hyper-parameters are selected on the proposed method and used on baseline without further testing. For instance, message passing methods SCNN/RESA are very robust against learning rate and backbone change, while baseline models (albeit primitive and inferior) are very sensitive to those hyper-parameters.
+
