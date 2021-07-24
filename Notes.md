@@ -25,3 +25,7 @@ We did not use transformer's masking, nor frozen batchnorm, we use only 2 classe
 **7. Why SAD implementation is indefinitely postponed?**
 
 The reproducibility of this method has always been an issue. Especially when there are [engineering tricks](https://github.com/cardwing/Codes-for-Lane-Detection/issues/208) that were not properly documented. For example, our baseline ENet already gets **95.61\%** on TuSimple with `train` alone, it could possibly reach the paper's ENet-SAD performance with `train+val`. We speculate the gains of SAD are mostly illusions from imperfect baseline hyper-parameter tuning, and can be mostly achieved with learning rate adjustments (**note that this is merely speculation, and should not be used as proof in any form of scientific papers!**). Before we successfully get performance gains from this method, we will not post the codes in this repo. Though anyone is encouraged to try SAD and make a pull request!
+
+**8. The effect of strong data augmentation on different lane detection approaches**
+
+Interestingly, segmentation-based methods (e.g. SCNN) do not overfit much, while non-segmentation methods (e.g. LSTR) easily overfit the data. Strong data augmentation (color distortion, flipping, rotating, cropping) is crucial, for methods such like LSTR to even work at all. While it could introduce too much disturbance, and degrades segmentation methods' performance.
