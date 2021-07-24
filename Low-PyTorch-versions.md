@@ -12,3 +12,7 @@ PATH = 'path to the pt file'
 x = torch.load(path, map_location='cpu')
 torch.save(x, PATH + '_converted.pt', _use_new_zipfile_serialization=False)
 ```
+
+## Mixed precision training
+
+Regretfully, for PyTorch version lower than 1.6, we dropped the amp support, it will not be used even if you specify `--mixed-precision`.
