@@ -1,6 +1,6 @@
 ## Model loading
 
-If you have lower PyTorch versions (e.g. restricted by CUDA version), and you want to load our trained weights, you need to convert them.
+If you have lower PyTorch versions, < 1.6.0 (e.g. restricted by CUDA version), and you want to load our trained weights, you need to convert them.
 
 First, install a CPU-only version of PyTorch 1.6, which should be possible for any machine.
 
