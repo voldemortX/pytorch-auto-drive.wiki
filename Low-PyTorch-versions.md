@@ -10,7 +10,7 @@ Then, load and save without using zip format (which was introduced at 1.6):
 import torch
 PATH = 'path to the pt file'
 x = torch.load(PATH, map_location='cpu')
-torch.save(x, PATH + '_converted.pt', _use_new_zipfile_serialization=False)
+torch.save(x, PATH[: PATH.rfind('.')] + '_converted.pt', _use_new_zipfile_serialization=False)
 ```
 
 ## Mixed precision training
