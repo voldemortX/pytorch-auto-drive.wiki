@@ -29,3 +29,7 @@ The reproducibility of this method has always been an issue. Especially when the
 **8. The effect of strong data augmentation on different lane detection approaches**
 
 Interestingly, segmentation-based methods (e.g. SCNN) do not overfit much, while non-segmentation methods (e.g. LSTR) easily overfit the data. Strong data augmentation (color distortion, flipping, rotating, cropping) is crucial, for methods such like LSTR to even work at all. While it could introduce too much disturbance, and degrades segmentation methods' performance.
+
+**9. BézierLaneNet disclaimer**
+
+Our BézierLaneNet is the CVPR 2022 Feng et al. paper, which is unrelated to another lane detection system with (almost) the same name: [mo-vic/BezierLaneNet](https://github.com/mo-vic/BezierLaneNet). BezierLaneNet directly uses PolyLaneNet to optimize Bézier curves, and similarly found the use of a sampling loss like BézierLaneNet. Although never evaluated on any benchmark or written in any academical paper or report, these two works are independent findings. The PytorchAutoDrive team and BézierLaneNet authors recommend to recognize them together, although whether to do that academically, is left for one's deliberation.
